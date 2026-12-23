@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" width="240" height="240" role="img" aria-label="Bieu trung ca nhan Phan Anh Tu KHMT-K67">
+  <defs>
+    <linearGradient id="bgTeal" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f4c4c"/>
+      <stop offset="100%" stop-color="#148078"/>
+    </linearGradient>
+  </defs>
+  <rect width="240" height="240" rx="120" fill="url(#bgTeal)"/>
+  <circle cx="120" cy="120" r="106" fill="none" stroke="#99f6e4" stroke-width="3" stroke-dasharray="8 6"/>
+  <text x="120" y="108" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="52" font-weight="800" fill="#ffffff" letter-spacing="3">PAT</text>
+  <rect x="34" y="136" width="172" height="34" rx="17" fill="#082f2f"/>
+  <text x="120" y="158" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#ccfbf1">KHMT-K67 | 263631469</text>
+</svg>
